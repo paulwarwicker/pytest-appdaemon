@@ -45,7 +45,7 @@ jobs:
 
       - name: Run example tests
         run: |
-          python -m pytest example/tests/ -v
+          python -m pytest examples/tests/ -v
 
   package:
     name: Build and validate package
