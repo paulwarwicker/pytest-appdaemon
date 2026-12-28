@@ -82,6 +82,17 @@ jobs:
         run: |
           python -m twine check --strict dist/*
 
+      - name: Test wheel installation
+        run: |
+          python -m venv /tmp/pytest-appdaemon-wheel
+          /tmp/pytest-appdaemon-wheel/bin/python -m pip install dist/*.whl
+
+          cd /tmp
+          /tmp/pytest-appdaemon-wheel/bin/python -c \
+            "import pytest_appdaemon; print(pytest_appdaemon.__version__)"
+
+          /tmp/pytest-appdaemon-wheel/bin/python -m pip check
+
       - name: List distributions
         run: |
           ls -lh dist/
