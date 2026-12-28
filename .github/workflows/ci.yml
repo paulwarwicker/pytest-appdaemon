@@ -1,4 +1,3 @@
-      - name: Build distributions
 name: Python CI
 
 on:
