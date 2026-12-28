@@ -1,3 +1,7 @@
+[![Python CI](https://github.com/paulwarwicker/pytest-appdaemon/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/paulwarwicker/pytest-appdaemon/actions/workflows/ci.yml)
+[![Publish to PyPI](https://github.com/paulwarwicker/pytest-appdaemon/actions/workflows/publish.yml/badge.svg)](https://github.com/paulwarwicker/pytest-appdaemon/actions/workflows/publish.yml)
+[![PyPI version](https://img.shields.io/pypi/v/pytest-appdaemon)](https://pypi.org/project/pytest-appdaemon/)
+
 # pytest-appdaemon
 Ergonomic and pythonic unit testing for AppDaemon apps. Utilities to allow you to test your AppDaemon home automation apps using all the _pythonic_ testing patterns you are already familiar with.
 
@@ -173,6 +177,4 @@ pytest-appdaemon is a maintained successor to appdaemon-testing,
 originally developed by Nick Whyte and published under the MIT License.
 
 This project builds upon Nick's original implementation, with
-subsequent modifications and ongoing maintenance by Paul Warwicker.
-
-[![CI](https://github.com/paulwarwicker/pytest-appdaemon/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/paulwarwicker/pytest-appdaemon/actions/workflows/ci.yml)
+subsequent modifications and ongoing maintenance.
