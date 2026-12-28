@@ -1,0 +1,8 @@
+*.egg-info/
+.pytest_cache/
+dist/
+target/
+build/
+site/
+__pycache__
+.coverage
