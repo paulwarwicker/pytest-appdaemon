@@ -1,7 +1,7 @@
-site_name: appdaemon-testing
+site_name: pytest-appdaemon
 site_description: Ergonomic unit testing for AppDaemon applications
-repo_url: https://github.com/paulwarwicker/appdaemon-testing
-repo_name: paulwarwicker/appdaemon-testing
+repo_url: https://github.com/paulwarwicker/pytest-appdaemon
+repo_name: paulwarwicker/pytest-appdaemon
 docs_dir: docs
 
 theme:
