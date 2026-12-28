@@ -15,7 +15,7 @@ pip install pytest-appdaemon pytest pytest-asyncio
 ## Full Documentation
 
 The complete Markdown documentation and API reference are published on
-[Read the Docs](https://appdaemon-testing.readthedocs.io/en/latest/).
+[Read the Docs](https://pytest-appdaemon.readthedocs.io/en/latest/).
 
 ## Writing your first test
 

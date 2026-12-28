@@ -3,11 +3,11 @@ name: Python CI
 on:
   push:
     branches:
-      - develop
+      - main
 
   pull_request:
     branches:
-      - develop
+      - main
 
   workflow_dispatch:
 
@@ -46,6 +46,13 @@ jobs:
       - name: Run example tests
         run: |
           python -m pytest examples/tests/ -v
+
+      - name: Run coverage
+        run: |
+          python -m pip install coverage
+          coverage run --branch --source=pytest_appdaemon \
+            -m pytest pytest_appdaemon_tests examples/tests -q
+          coverage report --fail-under=100
 
   package:
     name: Build and validate package
